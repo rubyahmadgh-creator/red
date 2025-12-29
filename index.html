@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>🖤 إدراك مفاهيم – لون أحمر 🖤</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- شاشة البداية -->
+  <div class="screen active" id="startScreen">
+    <div class="box">
+      <h1>🖤 إدراك مفاهيم – لون أحمر 🖤</h1>
+      <button id="startBtn">ابدأ</button>
+    </div>
+  </div>
+
+  <!-- شاشة اللعبة -->
+  <div class="screen" id="gameScreen">
+    <div class="game-container">
+
+      <img id="mainImage">
+
+      <video id="fareedVideo" muted>
+        <source src="https://raw.githubusercontent.com/rubyahmadgh-creator/filecolor-/main/fareed%201%20sec.mp4">
+      </video>
+
+      <div id="choices" class="choices hidden">
+        <img id="choiceLeft">
+        <img id="choiceRight">
+      </div>
+
+      <audio id="audio"></audio>
+    </div>
+  </div>
+
+  <!-- شاشة النهاية -->
+  <div class="screen" id="endScreen">
+    <div class="box">
+      <video autoplay loop>
+        <source src="https://raw.githubusercontent.com/rubyahmadgh-creator/naqes/main/fareed%20clab.mp4">
+      </video>
+      <button onclick="location.reload()">خروج</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
